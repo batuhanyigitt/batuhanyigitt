@@ -3,40 +3,21 @@
 <a href="https://www.linkedin.com/in/batuhan-yi%C4%9Fit-19b67a149/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>
 <a href="mailto:abatuhanyigitt@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email abatuhanyigitt@gmail.com" /></a>
 
-Senior software engineer with 7 years of production experience, now focused on **AI automation**: agent workflows, LLM pipelines with evidence checks and human review, and the tooling around them. Before that I built localized WordPress and WooCommerce e-commerce platforms for 15+ markets, and I still ship across the stack in Python, TypeScript, PHP and Swift.
+<img src="assets/status.svg" width="100%" alt="Open to work. Now building CommerceFlow AI and Plenum. Based in Poznań, Poland, remote friendly." />
 
-I like owning a feature from requirements through implementation, testing and handover, in remote teams. Open to B2B cooperation in Poland and remote contracts across Europe.
+Senior software engineer with 7 years of production experience, now focused on **AI automation**: agent workflows, LLM pipelines with evidence checks and human review, and the tooling around them. Before that I built localized WordPress and WooCommerce platforms for 15+ markets, and I still ship across the stack in Python, TypeScript, PHP and Swift.
+
+I like owning a feature from requirements through implementation, testing and handover, in remote teams. Open to B2B cooperation in Poland and remote contracts across Europe. M.A. in Language, Mind and Technology from Adam Mickiewicz University, Poznań. I speak Turkish (native), English (C1) and Polish (A2).
+
+<img src="assets/stats.svg" width="100%" alt="7+ years in production, 15+ markets localized, 3 languages spoken, 4 open source projects." />
+
+<img src="assets/marquee.svg" width="100%" alt="Python, FastAPI, PostgreSQL, Claude, agent workflows, Swift, webhooks, WordPress, WooCommerce, TypeScript, Docker and more." />
 
 ### What I work on
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>AI automation and agents</b><br />
-      Claude-based assistants and LLM workflows where deterministic code comes first, AI interprets only what needs interpreting, and a human makes the final call. Internal tooling for QA, task analysis and content review.
-    </td>
-    <td width="50%" valign="top">
-      <b>Backend and APIs</b><br />
-      Python and FastAPI services on PostgreSQL: signed webhooks, idempotent ingestion, job queues with retries and dead-lettering, and audit trails.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Developer tooling</b><br />
-      Native macOS apps in Swift, command-line tools and MCP servers that bring coding agents, git worktrees and local models together in one place.
-    </td>
-    <td width="50%" valign="top">
-      <b>E-commerce platforms</b><br />
-      Localized WordPress and WooCommerce journeys for 15+ markets, from advertorial to checkout and post-purchase upsells, with release quality covered by Core Web Vitals checks, Jest and GitHub Actions.
-    </td>
-  </tr>
-</table>
+<img src="assets/skills.svg" width="100%" alt="AI automation and agents; backend and APIs; developer tooling; e-commerce platforms." />
 
-### Experience
-
-<img src="assets/experience.svg" width="100%" alt="Experience: ITouch Systems, Frontend Web Developer (2019–2022); Tuvval Creative, WordPress Developer (2022–2023); Madebycat, Front-End Engineer (2024); Next Figures, Front-End Developer (2025–2026); bold.one, Web Operations Specialist (2026–now)." />
-
-M.A. in Language, Mind and Technology from Adam Mickiewicz University, Poznań. Web development tutor at Yazilim Kids Akademi from 2023 to 2026. I speak Turkish (native), English (C1) and Polish (A2).
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Stack
 
@@ -55,6 +36,8 @@ Also Claude Code and Codex agents, MCP, n8n, REST APIs and webhooks, WooCommerce
 <a href="https://mdonboard.com/"><img src="assets/project-md-onboard.svg" width="49%" alt="MD ONBOARD, via Next Figures: custom WordPress front end built from ACF flexible-content layouts and Gutenberg components." /></a>
 
 More live work: the [Next Figures](https://nextfigures.com/) agency site and the [ITouch Systems](https://itouch.com.tr/) corporate site.
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Open source
 
