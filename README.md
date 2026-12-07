@@ -65,12 +65,6 @@ More live work: the [Next Figures](https://nextfigures.com/) agency site and the
 
 ### Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/batuhanyigitt/batuhanyigitt/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/batuhanyigitt/batuhanyigitt/output/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/batuhanyigitt/batuhanyigitt/output/snake-dark.svg" width="100%" alt="My contribution graph being eaten by a snake" />
-</picture>
-
 <img src="https://streak-stats.demolab.com?user=batuhanyigitt&background=0E1A2C&border=22385A&stroke=22385A&ring=5CC8FF&fire=FFB547&currStreakNum=EAF2FB&sideNums=EAF2FB&currStreakLabel=5CC8FF&sideLabels=8EA5C0&dates=8EA5C0&border_radius=12" width="49%" alt="GitHub contribution streak for batuhanyigitt" />
 
 <img src="https://komarev.com/ghpvc/?username=batuhanyigitt&style=flat-square&color=22385A&label=profile%20views" alt="Profile views" />
